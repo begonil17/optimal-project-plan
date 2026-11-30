@@ -21,7 +21,7 @@ def ask_number(prompt, number_type):
             print("Please enter a valid number :()")
 
 def get_projects():
-    available_time = math.floor(ask_number("How much time (hours) do you got kral?", float)*2)
+    available_time = math.floor(ask_number("How much time (hours) do you got?", float)*2)
 
     while True:
         name = input("Project name (Enter to finish): ").strip()
@@ -46,4 +46,9 @@ def get_projects():
 
 available_time,projects = get_projects()
 solution = find_solution(available_time,projects)
-print(solution)
+
+if not solution:
+    print("No avaliable project")
+else:
+    for i,project in enumerate(solution, start=1):
+        print(f"Project {i}: {project['name']}")
