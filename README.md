@@ -91,7 +91,6 @@ Currently, the output displays the selected project dictionaries. Their stored `
 
 ## Future work
 
-- Format the output into a readable project plan.
 - Support custom value factors alongside usefulness and interest.
 - Add a database to save projects and track their status.
 - Allow users to update existing projects and generate new plans based on their remaining work.
